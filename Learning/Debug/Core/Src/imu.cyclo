@@ -1,0 +1,4 @@
+../Drivers/CMSIS/Include/core_cm4.h:1684:22:__NVIC_EnableIRQ	2
+../Core/Src/imu.c:15:6:USART1_Init	1
+../Core/Src/imu.c:20:6:USART2_Init	1
+../Core/Src/imu.c:30:6:USART2_IRQHandler	3
